@@ -1,0 +1,8 @@
+{
+  "name": "task2-library",
+  "version": "1.0.0",
+  "description": "Random phrase generator and random number iterator",
+  "main": "lib/index.js",
+  "author": "Darya Dolgih",
+  "license": "MIT"
+}
